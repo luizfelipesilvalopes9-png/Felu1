@@ -1523,7 +1523,7 @@ INSERT INTO `wp_options` (`option_id`, `option_name`, `option_value`, `autoload`
 (320, 'wc_settings_tab_jadlog_url_inclusao_pedidos', 'http://mockserver:1080/embarcador/api/pedido/incluir', 'yes'),
 (321, 'wc_settings_tab_jadlog_url_cancelamento_pedidos', 'http://mockserver:1080/embarcador/api/pedido/cancelar', 'yes'),
 (322, 'wc_settings_tab_jadlog_url_consulta_pedidos', 'http://mockserver:1080/embarcador/api/tracking/consultar', 'yes'),
-(323, 'wc_settings_tab_jadlog_key_embarcador', 'Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiI2NjAxMSJ9.I2Wn98Cp_2Rn5mfZ_hPUfL1s2TftgLPtwGnxyT8se4A', 'yes'),
+(323, 'wc_settings_tab_jadlog_key_embarcador', 'Bear1r XXXXXXXX', 'yes'),
 (324, 'wc_settings_tab_jadlog_codigo_cliente', '66011', 'yes'),
 (325, 'wc_settings_tab_jadlog_conta_corrente', '003302', 'yes'),
 (326, 'wc_settings_tab_jadlog_senha', 'Ts88iaM81ak', 'yes'),
